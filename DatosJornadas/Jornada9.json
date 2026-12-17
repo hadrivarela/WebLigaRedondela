@@ -1,0 +1,34 @@
+{
+  "numero": 9,
+  "fecha": "2026-12-13",
+  "partidos": [
+    {
+      "local": "O FUNIL",
+      "visitante": "BARRACA DE FREDDY",
+      "campo": "Sampaio",
+      "gl": 0,
+      "gv": 0
+    },
+    {
+      "local": "CABEIRO",
+      "visitante": "BANDEIRA",
+      "campo": "O Viso",
+      "gl": 2,
+      "gv": 4
+    },
+    {
+      "local": "SAXAMONDE",
+      "visitante": "P. CHEGAMOS",
+      "campo": "Soutomaior",
+      "gl": 2,
+      "gv": 0
+    },
+    {
+      "local": "BARRIO SPORT",
+      "visitante": "CASAS SANFER",
+      "campo": "Arcade",
+      "gl": 2,
+      "gv": 8
+    }
+  ]
+}

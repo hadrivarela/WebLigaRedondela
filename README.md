@@ -49,7 +49,7 @@ teléfono/email de contacto).
    Dejar el resultado vacío marca el partido como "Pendiente".
 5. Pulsa **Generar JSON** y después **Descargar JSON**.
 6. Guarda el archivo descargado como `DatosJornadas/JornadaN.json` (siguiendo
-   la numeración correlativa) y haz commit + push **solo de ese archivo**
+   la numeración de la jornada) y haz commit + push **solo de ese archivo**
    (admin.html, assets/admin.js e ImagenesOrigen/ ya están ignorados por
    git). Al publicarse en GitHub Pages, `index.html` la detectará
    automáticamente.
@@ -91,8 +91,8 @@ teléfono/email de contacto).
 
 `index.html` no puede listar carpetas (es una web estática), así que
 `assets/app.js` va pidiendo `DatosJornadas/Jornada1.json`,
-`DatosJornadas/Jornada2.json`... hasta encontrar el primer número que no
-existe. Por eso los archivos deben numerarse de forma correlativa sin huecos.
+`DatosJornadas/Jornada2.json`... y permite un hueco aislado; termina al encontrar
+dos números consecutivos que no existen.
 
 Con todas las jornadas cargadas, la web calcula en el navegador:
 

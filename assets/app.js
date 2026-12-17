@@ -55,9 +55,10 @@ async function cargarCampos() {
 
 // Las jornadas se guardan como DatosJornadas/Jornada1.json, Jornada2.json, ...
 // Al ser una web estática no se puede listar la carpeta, así que se prueban
-// números consecutivos hasta que uno no exista.
+// los números y se tolera un hueco aislado.
 async function cargarJornadas(maxJornadas = 300) {
   const jornadas = [];
+  let jornadasAusentesConsecutivas = 0;
   for (let n = 1; n <= maxJornadas; n++) {
     let res;
     try {
@@ -65,7 +66,13 @@ async function cargarJornadas(maxJornadas = 300) {
     } catch (e) {
       break;
     }
+    if (res.status === 404) {
+      jornadasAusentesConsecutivas++;
+      if (jornadasAusentesConsecutivas >= 2) break;
+      continue;
+    }
     if (!res.ok) break;
+    jornadasAusentesConsecutivas = 0;
     try {
       jornadas.push(await res.json());
     } catch (e) {
